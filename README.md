@@ -46,7 +46,7 @@ npm run dev      # http://localhost:8787 serves the page and the rooms
 npm run deploy   # deploy the Worker
 ```
 
-The GitHub Pages build points at `https://retro-rumble.zancato-t.workers.dev` (see `API` in `public/index.html`).
+The GitHub Pages build points at `https://retro-rumble.snowu.workers.dev` (see `API` in `public/index.html`).
 
 ## Credits
 

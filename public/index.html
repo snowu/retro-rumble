@@ -687,7 +687,7 @@ const store = {
 };
 const params = new URLSearchParams(location.search);
 // GitHub Pages only serves the page; rooms live on the Cloudflare Worker.
-const API = location.hostname.endsWith("github.io") ? "https://retro-rumble.zancato-t.workers.dev" : location.origin;
+const API = location.hostname.endsWith("github.io") ? "https://retro-rumble.snowu.workers.dev" : location.origin;
 
 // Must match VERSION in src/index.ts. GitHub Pages caches the page for ~10 minutes, so an old tab can outlive a deploy.
 const BUILD = "2026-10-31.1";
